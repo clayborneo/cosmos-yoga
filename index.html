@@ -50,7 +50,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Caveat:wght@600;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261120">
+<link rel="stylesheet" href="assets/style.css?v=20261130">
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -76,13 +76,20 @@ src="https://www.facebook.com/tr?id=1400458978895224&ev=PageView&noscript=1"
   <span class="bf-banner-txt"><strong>Early Black Friday deals</strong><span>$25 for 3 classes &middot; $35 two weeks unlimited &middot; $85/mo month to month</span></span>
   <span class="bf-banner-go">See the deals &rarr;</span>
 </a>
+<a class="mn-banner" id="mn-banner" href="13-magical-nights/" hidden>
+  <span class="mn-banner-txt"><strong>13 Magical Nights</strong><span>A winter solstice ritual &middot; December 8 + December 21 &middot; $50 for both gatherings</span></span>
+  <span class="mn-banner-go">Save my seat &rarr;</span>
+</a>
 <a class="soft-banner" id="soft-banner" href="pricing.html" hidden>Now open on the Southside &middot; new students: your first month unlimited is $70 &rarr;</a>
 <script>
-// The deals run through Mon Nov 30, 2026; from Dec 1 (Chattanooga time) the usual banner comes back.
-if (Date.now() >= Date.parse("2026-12-01T00:00:00-06:00")) {
-  document.getElementById("bf-banner").hidden = true;
-  document.getElementById("soft-banner").hidden = false;
-}
+// Chattanooga time. Black Friday through Mon Nov 30, 2026; 13 Magical Nights until its opening circle
+// begins (Tue Dec 8, 7 pm); then the usual banner.
+(function () {
+  var now = Date.now(), show = "bf-banner";
+  if (now >= Date.parse("2026-12-01T00:00:00-05:00")) show = "mn-banner";
+  if (now >= Date.parse("2026-12-08T19:00:00-05:00")) show = "soft-banner";
+  ["bf-banner", "mn-banner", "soft-banner"].forEach(function (id) { document.getElementById(id).hidden = id !== show; });
+})();
 </script>
 
 <header class="site-header">

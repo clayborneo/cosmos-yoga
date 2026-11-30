@@ -419,7 +419,7 @@ body.home-zine > * { position: relative; z-index: 1; }
 /* ===== Black Friday banner (homepage, Nov 2026; hides itself from Nov 30) ===== */
 .bf-banner { display: flex; align-items: center; justify-content: center; gap: 1rem; background: #121110; color: #f6f1e7;
   padding: .85rem 16px; text-decoration: none; font-family: var(--sans); }
-.bf-banner[hidden], .soft-banner[hidden] { display: none; }
+.bf-banner[hidden], .mn-banner[hidden], .soft-banner[hidden] { display: none; }
 .bf-banner:hover { color: #fff; text-decoration: none; }
 .bf-banner-stamp { flex: none; width: 46px; height: 46px; border-radius: 50%; background: #f6f1e7; display: grid; place-items: center; transform: rotate(-9deg); }
 .bf-banner-stamp img { width: 80%; }
@@ -435,3 +435,12 @@ body.home-zine > * { position: relative; z-index: 1; }
   .bf-banner-txt span { font-size: .8rem; }
   .bf-banner-go { display: none; }
 }
+
+/* 13 Magical Nights homepage banner (Dec 1 to Dec 8, 2026), in the landing page's colors */
+.mn-banner { display: flex; align-items: center; justify-content: center; gap: 1.2rem; background: #104244; color: #f6f1e7; padding: .75rem 1.2rem; text-decoration: none; }
+.mn-banner:hover { color: #fff; text-decoration: none; }
+.mn-banner-txt { display: flex; flex-direction: column; line-height: 1.3; }
+.mn-banner-txt strong { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.15rem; color: #efab2e; }
+.mn-banner-txt span { font-size: .92rem; }
+.mn-banner-go { flex: none; background: #efab2e; color: #104244; font-weight: 700; font-size: .9rem; padding: .45rem .95rem; border-radius: 999px; white-space: nowrap; }
+@media (max-width: 640px) { .mn-banner { flex-direction: column; gap: .55rem; text-align: center; } }
