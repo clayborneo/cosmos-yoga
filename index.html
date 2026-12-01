@@ -71,24 +71,16 @@ src="https://www.facebook.com/tr?id=1400458978895224&ev=PageView&noscript=1"
 </head>
 <body class="home-zine">
 
-<a class="bf-banner" id="bf-banner" href="black-friday/">
-  <span class="bf-banner-stamp"><img src="assets/black-friday/stamp.svg" alt=""></span>
-  <span class="bf-banner-txt"><strong>Early Black Friday deals</strong><span>$25 for 3 classes &middot; $35 two weeks unlimited &middot; $85/mo month to month</span></span>
-  <span class="bf-banner-go">See the deals &rarr;</span>
-</a>
-<a class="mn-banner" id="mn-banner" href="13-magical-nights/" hidden>
+<a class="mn-banner" id="mn-banner" href="13-magical-nights/">
   <span class="mn-banner-txt"><strong>13 Magical Nights</strong><span>A winter solstice ritual &middot; December 8 + December 21 &middot; $50 for both gatherings</span></span>
   <span class="mn-banner-go">Save my seat &rarr;</span>
 </a>
 <a class="soft-banner" id="soft-banner" href="pricing.html" hidden>Now open on the Southside &middot; new students: your first month unlimited is $70 &rarr;</a>
 <script>
-// Chattanooga time. Black Friday through Mon Nov 30, 2026; 13 Magical Nights until its opening circle
-// begins (Tue Dec 8, 7 pm); then the usual banner.
+// Chattanooga time. 13 Magical Nights until its opening circle begins (Tue Dec 8, 7 pm); then the usual banner.
 (function () {
-  var now = Date.now(), show = "bf-banner";
-  if (now >= Date.parse("2026-12-01T00:00:00-05:00")) show = "mn-banner";
-  if (now >= Date.parse("2026-12-08T19:00:00-05:00")) show = "soft-banner";
-  ["bf-banner", "mn-banner", "soft-banner"].forEach(function (id) { document.getElementById(id).hidden = id !== show; });
+  if (Date.now() < Date.parse("2026-12-08T19:00:00-05:00")) return;
+  document.getElementById("mn-banner").hidden = true; document.getElementById("soft-banner").hidden = false;
 })();
 </script>
 
@@ -100,6 +92,7 @@ src="https://www.facebook.com/tr?id=1400458978895224&ev=PageView&noscript=1"
       <a href="classes.html">Classes</a>
       <a href="pricing.html">Pricing</a>
       <a href="teachers.html">Teachers</a>
+      <a href="13-magical-nights/">13 Magical Nights</a>
       <a href="movie-night.html">Movie Night</a>
       <a href="faq.html">FAQ</a>
     </div>
