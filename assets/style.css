@@ -436,11 +436,18 @@ body.home-zine > * { position: relative; z-index: 1; }
   .bf-banner-go { display: none; }
 }
 
-/* 13 Magical Nights homepage banner (Dec 1 to Dec 8, 2026), in the landing page's colors */
-.mn-banner { display: flex; align-items: center; justify-content: center; gap: 1.2rem; background: #104244; color: #f6f1e7; padding: .75rem 1.2rem; text-decoration: none; }
+/* 13 Magical Nights homepage banner (Dec 1 to Dec 8, 2026), on the landing page's smoke photo, turned on its side (smoke-banner.webp): the smoke drifts in from both ends; a phone gets the photo upright */
+.mn-banner { position: relative; overflow: hidden; isolation: isolate; display: flex; align-items: center; justify-content: center; gap: 2rem; color: #f6f1e7; padding: 2rem 1.2rem; text-decoration: none; text-shadow: 0 1px 10px rgba(14,12,44,.8); background: #20164f; }
+.mn-banner::before, .mn-banner::after { content: ""; position: absolute; top: 0; bottom: 0; right: 0; width: max(110px, calc(50% - 225px)); z-index: -1; -webkit-mask-image: linear-gradient(90deg, transparent, #000 55%); mask-image: linear-gradient(90deg, transparent, #000 55%); background: url(magical-nights/smoke-banner.webp) 100% 30% / auto 250% no-repeat; }
+.mn-banner::before { right: auto; left: 0; transform: scaleX(-1); }
 .mn-banner:hover { color: #fff; text-decoration: none; }
 .mn-banner-txt { display: flex; flex-direction: column; line-height: 1.3; }
-.mn-banner-txt strong { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.15rem; color: #efab2e; }
-.mn-banner-txt span { font-size: .92rem; }
-.mn-banner-go { flex: none; background: #efab2e; color: #104244; font-weight: 700; font-size: .9rem; padding: .45rem .95rem; border-radius: 999px; white-space: nowrap; }
-@media (max-width: 640px) { .mn-banner { flex-direction: column; gap: .55rem; text-align: center; } }
+.mn-banner-txt strong { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.45rem; color: #f7bd4c; }
+.mn-banner-txt > span { font-size: .92rem; }
+.mn-banner-go { flex: none; background: #efab2e; color: #104244; font-weight: 700; font-size: .9rem; padding: .45rem .95rem; border-radius: 999px; white-space: nowrap; text-shadow: none; }
+@media (max-width: 900px) {
+  .mn-banner { flex-direction: column; gap: .8rem; text-align: center; padding: 1.7rem 1.2rem; }
+  .mn-banner::before { width: 100%; transform: none; -webkit-mask-image: none; mask-image: none; background: linear-gradient(rgba(24,16,62,.5), rgba(24,16,62,.5)), url(magical-nights/incense.webp) 50% 10% / 100% auto no-repeat; }
+  .mn-banner::after { display: none; }
+  .mn-banner-txt .mn-dot { display: none; } .mn-banner-txt .mn-price { display: block; }
+}
