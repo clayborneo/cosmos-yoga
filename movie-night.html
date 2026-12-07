@@ -12,20 +12,20 @@
 <!-- the share picture is made by flyer/movie-night/src/build_og.py in the cosmos repo; for the next night, rebuild it and update the title, description and image lines here (crawlers do not run the page script) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Cosmos Yoga">
-<meta property="og:title" content="Mystery Movie Night No. 4 · Fri Nov 20 | Cosmos Yoga">
-<meta property="og:description" content="A free film on the big screen at the studio, Fri Nov 20, doors 7:00. BYO picnic-style seating, snack bar, title revealed at the door. Save your seat.">
+<meta property="og:title" content="Mystery Movie Night No. 5 · Fri Dec 11 | Cosmos Yoga">
+<meta property="og:description" content="A free film on the big screen at the studio, Fri Dec 11, doors 7:00. BYO picnic-style seating, snack bar, title revealed at the door. Save your seat.">
 <meta property="og:url" content="https://cosmosyogachattanooga.com/movie-night.html">
-<meta property="og:image" content="https://cosmosyogachattanooga.com/assets/movie-night/no4-share.jpg">
+<meta property="og:image" content="https://cosmosyogachattanooga.com/assets/movie-night/no5-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Cosmos presents Mystery Movie Night No. 4 · Fri Nov 20 · doors 7:00 · film 7:30">
+<meta property="og:image:alt" content="Cosmos presents Mystery Movie Night No. 5 · Fri Dec 11 · doors 7:00 · film 7:30">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mystery Movie Night No. 4 · Fri Nov 20 | Cosmos Yoga">
-<meta name="twitter:description" content="A free film on the big screen at the studio, Fri Nov 20. Save your seat.">
-<meta name="twitter:image" content="https://cosmosyogachattanooga.com/assets/movie-night/no4-share.jpg">
+<meta name="twitter:title" content="Mystery Movie Night No. 5 · Fri Dec 11 | Cosmos Yoga">
+<meta name="twitter:description" content="A free film on the big screen at the studio, Fri Dec 11. Save your seat.">
+<meta name="twitter:image" content="https://cosmosyogachattanooga.com/assets/movie-night/no5-share.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=Caveat:wght@700&family=Fraunces:ital,wght@0,600;0,700;1,600&family=Poiret+One&family=News+Cycle:wght@700&family=Archivo+Black&family=Ultra&family=Shrikhand&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&family=Caveat:wght@700&family=Fraunces:ital,wght@0,600;0,700;1,600&family=Poiret+One&family=News+Cycle:wght@700&family=Archivo+Black&family=Ultra&family=Shrikhand&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=20261111">
 <style>
 /* ===== Movie Night page: the night's poster, as a web page. Scoped to body.mn.
@@ -42,9 +42,10 @@ body.mn [hidden] { display: none !important; }
   --riddle-font: Fraunces, var(--serif-zine); --riddle-style: italic; --riddle-weight: 600; --riddle-size: clamp(1.2rem, 3.2vw, 2rem);
   --clue-box: transparent; --clue-radius: 0; --clue-pad: 0;
   --marq-font: inherit; --marq-weight: 800; --marq-spacing: .12em; --marq-color: inherit;
+  --hero-size: cover; --marq-shadow: none; --riddle-self: flex-start; --riddle-align: left; --riddle-max: 62%; --riddle-margin: clamp(1.6rem, 5vw, 3.2rem) 0 auto;
   position: relative; max-width: 1000px; margin: 0 auto; display: flex; flex-direction: column; aspect-ratio: 17 / 22;
   padding: clamp(1.6rem, 5vw, 3.2rem) clamp(1.2rem, 6vw, 4.5rem) clamp(1.4rem, 4vw, 2.6rem); text-align: center;
-  background-color: var(--edge); background-image: var(--veil), var(--hero); background-size: cover, cover; background-position: center, var(--hero-pos); background-repeat: no-repeat; }
+  background-color: var(--edge); background-image: var(--veil), var(--hero); background-size: cover, var(--hero-size); background-position: center, var(--hero-pos); background-repeat: no-repeat; }
 .mn-sheet::before, .mn-sheet::after { content: ""; position: absolute; top: 0; bottom: 0; width: 14%; pointer-events: none; }
 .mn-sheet::before { left: 0; background: linear-gradient(90deg, var(--edge), transparent); }
 .mn-sheet::after { right: 0; background: linear-gradient(270deg, var(--edge), transparent); }
@@ -56,7 +57,7 @@ body.mn [hidden] { display: none !important; }
 .mn-title span { display: block; }
 .mn-title .l2 { font-family: var(--title2-font); color: var(--title2-color); text-transform: var(--title2-transform); }
 .mn-no { font-family: var(--no-font); font-style: var(--no-style); font-weight: var(--no-weight); color: var(--accent); font-size: clamp(1.4rem, 4vw, 2.6rem); margin: 0; text-shadow: var(--title-shadow); }
-.mn-riddle { align-self: flex-start; text-align: left; max-width: 62%; margin: clamp(1.6rem, 5vw, 3.2rem) 0 auto;
+.mn-riddle { align-self: var(--riddle-self); text-align: var(--riddle-align); max-width: var(--riddle-max); margin: var(--riddle-margin);
   font-family: var(--riddle-font); font-style: var(--riddle-style); font-weight: var(--riddle-weight); color: var(--riddle-color); font-size: var(--riddle-size); line-height: 1.22;
   background: var(--clue-box); border-radius: var(--clue-radius); padding: var(--clue-pad); }
 /* the oval (a night's look sets clueShape: "oval"): an ellipse with enough room that the whole block of text sits inside it */
@@ -68,7 +69,7 @@ body.mn [hidden] { display: none !important; }
 .mn-clue-label { display: block; font-family: var(--sans, "Nunito Sans", sans-serif); font-style: normal; font-weight: 600; font-size: clamp(.6rem, 1.3vw, .78rem); letter-spacing: .3em; text-transform: uppercase; margin-bottom: .45rem; }
 .mn-foot { margin-top: auto; padding-top: clamp(1.6rem, 5vw, 3rem); }
 .mn-rule { display: block; width: 64px; height: 2px; background: var(--accent); margin: 0 auto 1rem; }
-.mn-marq { font-family: var(--marq-font); font-weight: var(--marq-weight); color: var(--marq-color); text-transform: uppercase; letter-spacing: var(--marq-spacing); font-size: clamp(1.05rem, 3.4vw, 2rem); line-height: 1.15; margin: 0; }
+.mn-marq { font-family: var(--marq-font); font-weight: var(--marq-weight); color: var(--marq-color); text-shadow: var(--marq-shadow); text-transform: uppercase; letter-spacing: var(--marq-spacing); font-size: clamp(1.05rem, 3.4vw, 2rem); line-height: 1.15; margin: 0; }
 .mn-addr { font-weight: 600; text-transform: uppercase; letter-spacing: .22em; font-size: clamp(.66rem, 1.6vw, .9rem); margin: .55rem 0 0; }
 .mn-line { font-size: clamp(.88rem, 1.7vw, 1.05rem); line-height: 1.45; margin: .4rem 0 0; }
 .mn-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem; margin-top: clamp(1.2rem, 3vw, 1.8rem); text-align: left; }
@@ -103,7 +104,7 @@ body.mn [hidden] { display: none !important; }
   .mn-sheet { aspect-ratio: auto; min-height: 92vh; padding-left: 1.2rem; padding-right: 1.2rem;
     background-size: cover, var(--hero-size-phone, cover); background-position: center, var(--hero-pos-phone, var(--hero-pos)); }   /* a night may show its whole picture across the top on a phone (night 4: the pieces would fall off the sides) */
   .mn-sheet::before, .mn-sheet::after { width: 8%; }
-  .mn-riddle { max-width: 88%; }
+  .mn-riddle { max-width: 88%; background: var(--clue-box-phone, var(--clue-box)); padding: var(--clue-pad-phone, var(--clue-pad)); border-radius: var(--clue-radius-phone, var(--clue-radius)); }   /* a night may give its clue a panel on a phone only (night 5: over the lit doorway) */
   .mn-riddle.oval { max-width: 92%; padding: 14% 10%; font-size: clamp(.82rem, 3.3vw, .98rem); margin-top: 34vh; }   /* room above the oval so the building shows on a phone */
   .mn-marq b { display: none; } .mn-marq span { display: block; }   /* the date on one line, the times on the next */
   .mn-row { flex-direction: column; align-items: stretch; }
@@ -188,7 +189,7 @@ body.mn [hidden] { display: none !important; }
   </div>
 </footer>
 
-<script src="assets/movie-night-content.js"></script>
+<script src="assets/movie-night-content.js?v=20261207"></script>
 <script>
 (function () {
   var C = window.MOVIE_NIGHT || {}, copy = C.copy || {}, nights = (C.nights || []).slice();

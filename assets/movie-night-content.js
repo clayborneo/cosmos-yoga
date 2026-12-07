@@ -217,6 +217,67 @@ window.MOVIE_NIGHT = {
           "--veil": "linear-gradient(180deg, rgba(31,14,7,.35) 0%, rgba(31,14,7,0) 26%, rgba(31,14,7,0) 62%, rgba(31,14,7,.75) 100%)"
         }
       }
+    },
+    {
+      no: 5,
+      date: "2026-12-11",
+      doors: "7:00",
+      film: "7:30",
+      rating: "R",
+      riddle: "The poets said the blessed fields have their own sun and their own stars. He'd trade all the glory in the world to walk home through them.",
+      tag: "a doorway in a wheat field",
+      hints: ["a stone doorway", "a field of wheat", "the light beyond"],
+      prize: "a famous Cosmos Combo (popcorn, candy and a drink) at the door",
+      rsvp: "https://go.mindbodyonline.com/book/app/classes/5755552?date=2026-12-11&mbo_src=links-shortcuts",   // Mindbody's booking page for the night, by the Links & Shortcuts pattern (2026-12-07)
+      hero: "assets/movie-night/no5-art.webp",
+      art: "assets/movie-night/no5-scene.webp",
+      alt: "A sepia photograph: a ruined stone wall alone in a wheat field under storm clouds, warm light pouring through its arched doorway",
+      flyer: "assets/movie-night/no5-post.webp",
+      credit: "Composited from CC0 photographs.",
+      title: "",
+      reveal: false,
+      recap: "",
+      // the poster's look: sepia photograph, capitals cut like a Roman inscription (Cinzel), cream and old gold.
+      // The clue sits just under the number, on the dark wall, so the lit doorway stays clear; the picture is drawn a
+      // little short of the sheet (from the top) so the date and the rest sit on the dark below the wheat; on a phone
+      // the whole picture runs across the top
+      look: {
+        clueLabel: "This week's mystery movie clue",
+        css: {
+          "--hero-size": "auto 86%",
+          "--hero-pos-phone": "50% 0",
+          "--hero-size-phone": "100% auto",
+          "--riddle-self": "center",
+          "--riddle-align": "center",
+          "--riddle-max": "64%",
+          "--riddle-margin": "clamp(.8rem, 2vw, 1.4rem) 0 auto",
+          "--clue-box-phone": "rgba(16, 11, 8, .66)",
+          "--clue-pad-phone": ".8rem 1rem",
+          "--clue-radius-phone": "14px",
+          "--marq-shadow": "0 2px 12px rgba(16,11,8,.95), 0 0 2px rgba(16,11,8,.9)",
+          "--title-shadow": "0 2px 18px rgba(16,11,8,.75)",
+          "--edge": "#100b08",
+          "--accent": "#d9a55f",
+          "--title-font": "'Cinzel', 'Fraunces', serif",
+          "--title-weight": "600",
+          "--title-spacing": ".04em",
+          "--title-color": "#f0d9ae",
+          "--no-font": "'Cinzel', 'Fraunces', serif",
+          "--no-style": "normal",
+          "--no-weight": "600",
+          "--riddle-font": "'Cinzel', 'Fraunces', serif",
+          "--riddle-style": "normal",
+          "--riddle-weight": "600",
+          "--riddle-color": "#f0d9ae",
+          "--riddle-size": "clamp(.85rem, 1.6vw, 1.08rem)",
+          "--marq-font": "'Cinzel', 'Fraunces', serif",
+          "--marq-weight": "700",
+          "--marq-spacing": ".08em",
+          "--marq-color": "#d9a55f",
+          "--hero-pos": "50% 0",
+          "--veil": "linear-gradient(180deg, rgba(16,11,8,.5) 0%, rgba(16,11,8,.08) 30%, rgba(16,11,8,0) 55%, rgba(16,11,8,.55) 74%, rgba(16,11,8,.95) 86%)"
+        }
+      }
     }
   ]
 };
