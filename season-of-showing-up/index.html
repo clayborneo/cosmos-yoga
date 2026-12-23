@@ -294,7 +294,7 @@ gtag('config', 'G-VC62RTNFSX', { allow_google_signals: false, allow_ad_personali
 // The Join buttons follow the enrollment window, in Chattanooga time:
 // before Dec 28 they say when enrollment opens; Dec 28 - Jan 8 they go to BUY (Pricing until it is set);
 // after Jan 8 they say enrollment is closed and go to Pricing. ?preview=open|before|closed forces a state.
-var BUY = "";   // the Mindbody contract link for the Season, once it exists
+var BUY = "https://go.mindbodyonline.com/book/app/pricing/bus_11kZEJgGrRECjp3272/cntr_11kZEJgGrRECjJY8G5?mbo_src=links-shortcuts";   // the Mindbody contract; it must be active and sold online Dec 28 - Jan 8
 var OPEN = Date.UTC(2026, 11, 28, 5);   // Mon Dec 28 2026, 00:00 Eastern
 var CLOSE = Date.UTC(2027, 0, 9, 5);    // after Fri Jan 8 2027, 23:59 Eastern
 var forced = (location.search.match(/[?&]preview=(\w+)/) || [])[1];
