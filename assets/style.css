@@ -419,7 +419,7 @@ body.home-zine > * { position: relative; z-index: 1; }
 /* ===== Black Friday banner (homepage, Nov 2026; hides itself from Nov 30) ===== */
 .bf-banner { display: flex; align-items: center; justify-content: center; gap: 1rem; background: #121110; color: #f6f1e7;
   padding: .85rem 16px; text-decoration: none; font-family: var(--sans); }
-.bf-banner[hidden], .mn-banner[hidden], .soft-banner[hidden] { display: none; }
+.bf-banner[hidden], .mn-banner[hidden], .sn-banner[hidden], .soft-banner[hidden] { display: none; }
 .bf-banner:hover { color: #fff; text-decoration: none; }
 .bf-banner-stamp { flex: none; width: 46px; height: 46px; border-radius: 50%; background: #f6f1e7; display: grid; place-items: center; transform: rotate(-9deg); }
 .bf-banner-stamp img { width: 80%; }
@@ -450,4 +450,17 @@ body.home-zine > * { position: relative; z-index: 1; }
   .mn-banner::before { width: 100%; transform: none; -webkit-mask-image: none; mask-image: none; background: linear-gradient(rgba(24,16,62,.5), rgba(24,16,62,.5)), url(magical-nights/incense.webp) 50% 10% / 100% auto no-repeat; }
   .mn-banner::after { display: none; }
   .mn-banner-txt .mn-dot { display: none; } .mn-banner-txt .mn-price { display: block; }
+}
+
+/* A Season of Showing Up homepage banner (Dec 27, 2026 to Jan 8, 2027), in the landing page's teal and gold */
+.sn-banner { display: flex; align-items: center; justify-content: center; gap: 2rem; background: #1d6b6e; color: #f6f1e7; padding: 1.3rem 1.2rem; text-decoration: none; }
+.sn-banner:hover { color: #fff; text-decoration: none; }
+.sn-banner-txt { display: flex; flex-direction: column; line-height: 1.35; }
+.sn-banner-txt strong { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.45rem; color: #f7bd4c; }
+.sn-banner-txt > span { font-size: .95rem; }
+.sn-banner-go { flex: none; background: #f2af46; color: #104244; font-weight: 700; font-size: .92rem; padding: .5rem 1.05rem; border-radius: 999px; white-space: nowrap; }
+.sn-banner:hover .sn-banner-go { background: #f7c26a; }
+@media (max-width: 900px) {
+  .sn-banner { flex-direction: column; gap: .8rem; text-align: center; padding: 1.3rem 1.2rem; }
+  .sn-banner-txt .sn-dot { display: none; } .sn-banner-txt .sn-by { display: block; }
 }
